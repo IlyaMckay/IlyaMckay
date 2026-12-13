@@ -18,11 +18,11 @@ I'm Ilya, based in Buenos Aires. Eight years in IT service management taught me 
 
 ### WHAT I'M BUILDING 👀
 
-The code of these runs on real company data, so it stays private. Each overview explains what the system does and how it is built.
+The code is private: the first two run on real company data, the third is a paid product. Each overview explains what the system does and how it is built.
 
 - 📊 [Attendance ETL Platform](https://github.com/IlyaMckay/attendance-etl-showcase) - consolidates access-control data from 18 offices in 11 countries for Power BI; monthly reporting went from about 6 hours to 15 minutes
-- 🪑 [Office Capacity Planner](https://github.com/IlyaMckay/office-capacity-planner-showcase) - seat planning for hybrid offices, with HR-driven rosters and role-based access
-- 📖 A Telegram bot that writes personalized Russian-language stories for children of families living abroad - in development
+- 🪑 [Office Capacity Planner](https://github.com/IlyaMckay/office-capacity-planner-showcase) - seat planning for hybrid offices, in use in the Argentina office since September 2026: staff read from the HR database, a schedule builder, role-based access; next step is rollout to other offices
+- 📖 [сюжетно](https://github.com/IlyaMckay/personalized_stories_for_kids-showcase) - a live, paid Telegram bot that writes personalized Russian-language stories for children of families living abroad; built by directing AI agents, with ~1,100 tests and 21 architecture decision records
 
 Earlier projects:
 
