@@ -21,7 +21,7 @@ I'm Ilya, based in Buenos Aires. Eight years in IT service management taught me 
 The code is private: the first two run on real company data, the third is a paid product. Each overview explains what the system does and how it is built.
 
 - 📊 [Attendance ETL Platform](https://github.com/IlyaMckay/attendance-etl-showcase) - consolidates access-control data from 18 offices in 11 countries for Power BI; monthly reporting went from about 6 hours to 15 minutes
-- 🪑 [Office Capacity Planner](https://github.com/IlyaMckay/office-capacity-planner-showcase) - seat planning for hybrid offices, in use in the Argentina office since September 2026: staff read from the HR database, a schedule builder, role-based access; next step is rollout to other offices
+- 🪑 [Office Capacity Planner](https://github.com/IlyaMckay/office-capacity-planner-showcase) - internal tool that replaced a hand-kept seating spreadsheet, in use since September 2026: staff read week by week from HR, one owner for every field, no real person's data in git
 - 📖 [сюжетно](https://github.com/IlyaMckay/personalized_stories_for_kids-showcase) - a live, paid service that writes personalized Russian-language stories for children of families abroad: peso pricing built around inflation with tax invoices in Argentina, a two-layer safety gate for children's content, an OWASP-mapped threat model
 
 Earlier projects:
