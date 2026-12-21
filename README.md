@@ -1,6 +1,6 @@
 ### HI THERE 👋
 
-I'm Ilya, based in Buenos Aires. Eight years in IT service management taught me where processes break. Now I build the internal tools that fix them: data pipelines, reporting, planning apps. I work AI-assisted: I set the requirements and the architecture, AI writes most of the code.
+I'm Ilya, based in Buenos Aires. Over ten years in IT service management and operations taught me where processes break. Now I build the internal tools that fix them: data pipelines, reporting, planning apps. I work AI-assisted: I set the requirements and the architecture, AI writes most of the code.
 
 ### FOR ME THERE'S NO ~~LIVE~~ CODE WITHOUT:
 <details><summary>
@@ -20,7 +20,7 @@ I'm Ilya, based in Buenos Aires. Eight years in IT service management taught me 
 
 The code is private: the company tools run on internal data, and the story service is a paid product. Each overview explains what the system does and how it is built.
 
-- 📊 [Attendance ETL Platform](https://github.com/IlyaMckay/attendance-etl-showcase) - consolidates access-control data from 18 offices in 11 countries for Power BI; monthly reporting went from about 6 hours to 15 minutes
+- 📊 [Attendance ETL Platform](https://github.com/IlyaMckay/attendance-etl-showcase) - consolidates access-control data from 16 offices in 10 countries for Power BI, about 18,000 records a month; replaced about 50 hours a month of manual work
 - 🪑 [Office Capacity Planner](https://github.com/IlyaMckay/office-capacity-planner-showcase) - internal tool that replaced a hand-kept seating spreadsheet, covering 17 offices in 10 countries: staff read week by week from HR, one owner for every field, no real person's data in git
 - 🎓 [Cross-functional QA qualification](https://github.com/IlyaMckay/crossfunc-qa-showcase) - internal tool: a credit map and a generated spec for assigning a new qualification automatically in the employee portal, checked by an independent oracle and mutation tests
 - 📖 [Siuzhetno](https://github.com/IlyaMckay/personalized_stories_for_kids-showcase) - a live, paid service that writes personalized Russian-language stories for children of families abroad: peso pricing built around inflation with tax invoices in Argentina, a two-layer safety gate for children's content, an OWASP-mapped threat model
